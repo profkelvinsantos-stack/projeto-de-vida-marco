@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto de Vida - Março</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Projeto de Vida – Março</h1>
+    <h3>Curso Técnico em Contabilidade</h3>
+
+    <p>
+        Esta atividade tem como objetivo levar você a refletir sobre suas escolhas,
+        sua trajetória e os caminhos que pretende construir a partir do curso técnico em Contabilidade.
+        Responda com atenção, organização e profundidade.
+    </p>
+
+    <h2>Quem você é hoje?</h2>
+    <textarea id="q1" placeholder="Descreva sua personalidade, valores e forma de agir..."></textarea>
+
+    <h2>Suas escolhas</h2>
+    <textarea id="q2" placeholder="Quais escolhas você já fez e como elas impactam sua vida?"></textarea>
+
+    <h2>Curso técnico e futuro</h2>
+    <textarea id="q3" placeholder="Por que escolheu Contabilidade? O que espera dessa formação?"></textarea>
+
+    <h2>Ética</h2>
+    <textarea id="q4" placeholder="Descreva uma decisão importante e analise sua postura..."></textarea>
+
+    <h2>Planejamento</h2>
+    <textarea id="q5" placeholder="Quais são seus objetivos e o que pretende fazer para alcançá-los?"></textarea>
+
+    <h2>Texto final</h2>
+    <textarea id="q6" placeholder="Como suas escolhas influenciam seu futuro?"></textarea>
+
+    <div class="buttons">
+        <button onclick="salvar()">Salvar</button>
+        <button onclick="exportar()">Exportar Backup</button>
+        <input type="file" id="importFile" onchange="importar(event)">
+        <button onclick="window.print()">Imprimir</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
